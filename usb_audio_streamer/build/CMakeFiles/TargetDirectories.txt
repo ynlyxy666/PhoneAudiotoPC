@@ -1,0 +1,4 @@
+F:/音频互转/usb_audio_streamer/build/CMakeFiles/usb_audio_streamer.dir
+F:/音频互转/usb_audio_streamer/build/CMakeFiles/INSTALL.dir
+F:/音频互转/usb_audio_streamer/build/CMakeFiles/ALL_BUILD.dir
+F:/音频互转/usb_audio_streamer/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,4 @@
+{
+  "enableCMake": true,
+  "sourceDirectory": "usb_audio_streamer"
+}

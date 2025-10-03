@@ -1,0 +1,10 @@
+^F:\音频互转\USB_AUDIO_STREAMER\BUILD\CMAKEFILES\BC99A9003FC65AD68A6A2C88CB7F9013\GENERATE.STAMP.RULE
+setlocal
+F:\CMake\bin\cmake.exe -SF:/音频互转/usb_audio_streamer -BF:/音频互转/usb_audio_streamer/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file F:/音频互转/usb_audio_streamer/build/USB_Audio_Streamer.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

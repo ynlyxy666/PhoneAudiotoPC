@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{77F6BEE9-17E4-32CE-841B-E168EE4844B9}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>usb_audio_streamer</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\音频互转\usb_audio_streamer\build\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">usb_audio_streamer.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">usb_audio_streamer</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\音频互转\usb_audio_streamer\build\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">usb_audio_streamer.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">usb_audio_streamer</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\音频互转\usb_audio_streamer\build\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">usb_audio_streamer.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">usb_audio_streamer</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\音频互转\usb_audio_streamer\build\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">usb_audio_streamer.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">usb_audio_streamer</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+F:\CMake\bin\cmake.exe -E copy_if_different F:/音频互转/usb_audio_streamer/libs/libusb/bin/libusb-1.0.dll F:/音频互转/usb_audio_streamer/build/bin/Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>libusb-1.0.lib;winmm.lib;ole32.lib;setupapi.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>F:/音频互转/usb_audio_streamer/libs/libusb/lib;F:/音频互转/usb_audio_streamer/libs/libusb/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/音频互转/usb_audio_streamer/build/lib/Debug/usb_audio_streamer.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/音频互转/usb_audio_streamer/build/bin/Debug/usb_audio_streamer.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+F:\CMake\bin\cmake.exe -E copy_if_different F:/音频互转/usb_audio_streamer/libs/libusb/bin/libusb-1.0.dll F:/音频互转/usb_audio_streamer/build/bin/Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>libusb-1.0.lib;winmm.lib;ole32.lib;setupapi.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>F:/音频互转/usb_audio_streamer/libs/libusb/lib;F:/音频互转/usb_audio_streamer/libs/libusb/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/音频互转/usb_audio_streamer/build/lib/Release/usb_audio_streamer.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/音频互转/usb_audio_streamer/build/bin/Release/usb_audio_streamer.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+F:\CMake\bin\cmake.exe -E copy_if_different F:/音频互转/usb_audio_streamer/libs/libusb/bin/libusb-1.0.dll F:/音频互转/usb_audio_streamer/build/bin/MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>libusb-1.0.lib;winmm.lib;ole32.lib;setupapi.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>F:/音频互转/usb_audio_streamer/libs/libusb/lib;F:/音频互转/usb_audio_streamer/libs/libusb/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/音频互转/usb_audio_streamer/build/lib/MinSizeRel/usb_audio_streamer.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/音频互转/usb_audio_streamer/build/bin/MinSizeRel/usb_audio_streamer.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\音频互转\usb_audio_streamer\include;F:\音频互转\usb_audio_streamer\libs\libusb\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+F:\CMake\bin\cmake.exe -E copy_if_different F:/音频互转/usb_audio_streamer/libs/libusb/bin/libusb-1.0.dll F:/音频互转/usb_audio_streamer/build/bin/RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>libusb-1.0.lib;winmm.lib;ole32.lib;setupapi.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>F:/音频互转/usb_audio_streamer/libs/libusb/lib;F:/音频互转/usb_audio_streamer/libs/libusb/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>F:/音频互转/usb_audio_streamer/build/lib/RelWithDebInfo/usb_audio_streamer.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>F:/音频互转/usb_audio_streamer/build/bin/RelWithDebInfo/usb_audio_streamer.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\音频互转\usb_audio_streamer\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/音频互转/usb_audio_streamer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/音频互转/usb_audio_streamer -BF:/音频互转/usb_audio_streamer/build --check-stamp-file F:/音频互转/usb_audio_streamer/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\CMake\share\cmake-4.1\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-4.1\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCXXCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeRCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\音频互转\usb_audio_streamer\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/音频互转/usb_audio_streamer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/音频互转/usb_audio_streamer -BF:/音频互转/usb_audio_streamer/build --check-stamp-file F:/音频互转/usb_audio_streamer/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\CMake\share\cmake-4.1\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-4.1\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCXXCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeRCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\音频互转\usb_audio_streamer\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/音频互转/usb_audio_streamer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/音频互转/usb_audio_streamer -BF:/音频互转/usb_audio_streamer/build --check-stamp-file F:/音频互转/usb_audio_streamer/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\CMake\share\cmake-4.1\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-4.1\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCXXCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeRCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\音频互转\usb_audio_streamer\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/音频互转/usb_audio_streamer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+F:\CMake\bin\cmake.exe -SF:/音频互转/usb_audio_streamer -BF:/音频互转/usb_audio_streamer/build --check-stamp-file F:/音频互转/usb_audio_streamer/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\CMake\share\cmake-4.1\Modules\CMakeCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCCompilerABI.c;F:\CMake\share\cmake-4.1\Modules\CMakeCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeCXXCompilerABI.cpp;F:\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeCompilerIdDetection.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerABI.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerId.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineCompilerSupport.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeDetermineSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeFindBinUtils.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitIncludeInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseImplicitLinkInfo.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeParseLibraryArchitecture.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeRCCompiler.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystem.cmake.in;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCXXCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestCompilerCommon.cmake;F:\CMake\share\cmake-4.1\Modules\CMakeTestRCCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ADSP-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMCC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\ARMClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\AppleClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Borland-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Cray-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\CrayClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Diab-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GHS-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IAR-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Intel-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVHPC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\OrangeC-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PGI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\PathScale-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Renesas-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SCO-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TI-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TIClang-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Tasking-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\Watcom-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-C-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;F:\CMake\share\cmake-4.1\Modules\CompilerId\VS-10.vcxproj.in;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeDetermineLinkerId.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\CMakeInspectCXXLinker.cmake;F:\CMake\share\cmake-4.1\Modules\Internal\FeatureTesting.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Determine-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-C.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;F:\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeCXXCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeRCCompiler.cmake;F:\音频互转\usb_audio_streamer\build\CMakeFiles\4.1.1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\音频互转\usb_audio_streamer\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="F:\音频互转\usb_audio_streamer\src\aoa_audio_streamer.cpp" />
+    <ClCompile Include="F:\音频互转\usb_audio_streamer\src\config_manager.cpp" />
+    <ClCompile Include="F:\音频互转\usb_audio_streamer\src\logger.cpp" />
+    <ClCompile Include="F:\音频互转\usb_audio_streamer\src\main.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="F:\音频互转\usb_audio_streamer\build\ZERO_CHECK.vcxproj">
+      <Project>{BBA3F554-75D2-3249-A7F8-ED9ECE141E84}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

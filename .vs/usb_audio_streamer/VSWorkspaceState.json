@@ -1,0 +1,8 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "usb_audio_streamer\\out\\build\\x64-Debug",
+      "usb_audio_streamer\\out\\install\\x64-Debug"
+    ]
+  }
+}

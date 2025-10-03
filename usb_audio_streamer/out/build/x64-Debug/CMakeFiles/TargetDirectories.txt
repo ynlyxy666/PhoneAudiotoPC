@@ -1,0 +1,6 @@
+F:/音频互转/usb_audio_streamer/out/build/x64-Debug/CMakeFiles/usb_audio_streamer.dir
+F:/音频互转/usb_audio_streamer/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+F:/音频互转/usb_audio_streamer/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+F:/音频互转/usb_audio_streamer/out/build/x64-Debug/CMakeFiles/list_install_components.dir
+F:/音频互转/usb_audio_streamer/out/build/x64-Debug/CMakeFiles/install.dir
+F:/音频互转/usb_audio_streamer/out/build/x64-Debug/CMakeFiles/install/local.dir
